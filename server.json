@@ -5,6 +5,10 @@
   "description": "WordPress MCP server: generate SEO posts, AI images, autoblog & WooCommerce on your self-hosted site",
   "version": "2.0.0",
   "websiteUrl": "https://www.wpwriter.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/yaniv-fink/wpwriter-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
