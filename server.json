@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.wpwriter/wordpress",
+  "title": "WPWriter — WordPress AI Content & SEO",
+  "description": "WordPress MCP server: generate SEO posts, AI images, autoblog & WooCommerce on your self-hosted site",
+  "version": "2.0.0",
+  "websiteUrl": "https://www.wpwriter.com/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.wpwriter.com/mcp"
+    }
+  ]
+}
